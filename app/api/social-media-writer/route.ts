@@ -90,11 +90,10 @@ export async function POST(request: Request) {
       console.error('Update usage failed:', consumeError)
       return NextResponse.json(
         {
-          error: '改寫成功，但更新使用次數時發生問題',
+          error: '更新使用次數時發生問題，請稍後再試',
           code: 'usage_update_failed',
-          outputs,
         },
-        { status: 207 }
+        { status: 500 }
       )
     }
   } catch (error) {
