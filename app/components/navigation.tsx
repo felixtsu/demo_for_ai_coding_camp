@@ -19,6 +19,7 @@ export async function Navigation() {
   const navItems = [
     { href: '/pricing', label: 'Pricing' },
     { href: '/contact', label: 'Contact' },
+    { href: '/social-media-writer', label: '社群改寫' },
   ]
 
   return (
@@ -37,12 +38,20 @@ export async function Navigation() {
         <div className="flex items-center gap-3">
           {user ? (
             <>
-              <Link
-                href="/rewrite"
-                className="rounded-lg border border-[#767676] bg-[#E3E3E3] px-2 py-2 text-base font-normal text-[#1E1E1E] transition-all duration-200 hover:bg-[#D9D9D9] hover:scale-[1.05] active:scale-[0.95] active:bg-[#CCCCCC]"
-              >
-                改寫
-              </Link>
+              <div className="flex items-center gap-2">
+                <Link
+                  href="/rewrite"
+                  className="rounded-lg border border-[#767676] bg-[#E3E3E3] px-2 py-2 text-base font-normal text-[#1E1E1E] transition-all duration-200 hover:bg-[#D9D9D9] hover:scale-[1.05] active:scale-[0.95] active:bg-[#CCCCCC]"
+                >
+                  改寫
+                </Link>
+                <Link
+                  href="/social-media-writer"
+                  className="rounded-lg border border-[#767676] bg-[#E3E3E3] px-2 py-2 text-base font-normal text-[#1E1E1E] transition-all duration-200 hover:bg-[#D9D9D9] hover:scale-[1.05] active:scale-[0.95] active:bg-[#CCCCCC]"
+                >
+                  社群改寫
+                </Link>
+              </div>
               <span className="hidden rounded-full bg-white/70 px-3 py-1 text-xs font-medium text-slate-500 shadow-sm sm:inline dark:bg-slate-800/80 dark:text-slate-300">
                 {user.email}
               </span>
